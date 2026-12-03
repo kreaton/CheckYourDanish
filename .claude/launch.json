@@ -16,7 +16,7 @@
     {
       "name": "ElForecast",
       "runtimeExecutable": "dotnet",
-      "runtimeArgs": ["run", "--project", "C:/Users/perhe/source/Claude/StromPriser/ElForecast", "--launch-profile", "http", "--no-launch-browser"],
+      "runtimeArgs": ["run", "--project", "C:/Users/perhe/source/Claude/ElForecast/ElForecast", "--launch-profile", "http", "--no-launch-browser"],
       "port": 5276
     },
     {
