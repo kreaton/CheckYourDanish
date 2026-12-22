@@ -7,7 +7,7 @@
 ![Installable web app](https://img.shields.io/badge/PWA-installable-lightgrey)
 [![GitHub stars](https://img.shields.io/github/stars/kreaton/CheckYourDanish?style=flat&logo=github&color=yellow)](https://github.com/kreaton/CheckYourDanish/stargazers)
 
-⭐ If Check Your Danish earns a place on your machine, [star it on GitHub](https://github.com/kreaton/CheckYourDanish) — it's free, made by one developer, and stars are how other people find it.
+⭐ If Check Your Danish earns a place on your machine, [star it on GitHub](https://github.com/kreaton/CheckYourDanish) — it's free, made by one developer, and stars are how other people find it. I'd also be grateful if you [buy me a coffee ☕](https://www.buymeacoffee.com/phejndorf) to show your appreciation.
 
 ![Check Your Danish: spell the Danish nouns and get the gender right](images/banner.png)
 
